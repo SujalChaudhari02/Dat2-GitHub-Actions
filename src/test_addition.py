@@ -1,4 +1,4 @@
-import addition
+import src.addition as addition
 
 def test_add():
     assert addition(2,3,4) == 9
